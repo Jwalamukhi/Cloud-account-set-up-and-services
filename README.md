@@ -1,6 +1,6 @@
 ## EX NO 1: Cloud-account-set-up-and-services
-## Name : ARCHANA S
-## Reg no: 212223040019
+## Name : JWALAMUKHI S
+## Reg no: 212223040079
 ## Aim:
 To create an cloud account in AWS and to explore all of its services.
 
